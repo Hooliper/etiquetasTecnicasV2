@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Etiqueta Tecnica</title>
+    
+    <link rel="stylesheet" href="etiqueta.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jsbarcode@3.11.5/dist/JsBarcode.all.min.js"></script>
+    <script src="etiqueta.js"></script>
+
+
+</head>
+<body>
+    <div class="container"></div>
+
+
+        <template id="plantilla-etiqueta">
+        <div class="box">
+            <div class="logo">
+                <div class="part1">
+                    <div class="titulos">
+                        <h5>Smart Tv</h5>
+                        <h1>PHILIPS</h1>
+                    </div>
+                    <div class="part12">
+                        <div class="ean">
+                            <svg id="barcode"></svg>
+                        </div>
+                        <span>541580</span>
+                        <div class="descripcion">SMART 50PHILIPS PUD7309/774K</div>
+                        <div class="fechaHora">
+                            11/04/2023, 07:50:55
+                        </div>
+                        <div class="suc">
+                            1502
+                        </div>
+                    </div>
+                </div>
+                <div class="part2">
+                </div>
+                <div class="part4">
+                </div>  
+                
+                <div class="part3">
+                    <div class="detalle">
+                        <img src="ok.png" width="20" height="20">
+                        <div>Marcador de detalles de Articulo</div>
+                    </div>
+
+                    <div class="divisionDetalles" style="width: 1px"></div>
+
+                    <div class="detalle">
+                       <img src="ok.png" width="20" height="20">
+                        <div>Marcador de detalles de Articulo</div>
+		            </div>
+
+                    <div class="divisionDetalles" style="width: 1px"></div>
+
+                    <div class="detalle">
+                        <img src="ok.png" width="20" height="20">
+                        <div>Marcador de detalles de Articulo</div>
+		            </div>
+                </div>
+                <div class="divisionDetalles" style="height: 1px"></div>
+                <div class="part3b">
+                    <div class="detalle">
+                        <img src="ok.png" width="20" height="20">
+                        <div>Marcador de detalles de Articulo</div>
+                    </div>
+
+                    <div class="divisionDetalles" style="width: 1px"></div>
+
+                    <div class="detalle">
+                        <img src="ok.png" width="20" height="20">
+                        <div>Marcador de detalles de Articulo</div>
+		            </div>
+
+                    <div class="divisionDetalles" style="width: 1px"></div>
+
+                    <div class="detalle">
+                        <img src="ok.png" width="20" height="20">
+                        <div>Marcador de detalles de Articulo</div>
+                    </div>
+                </div>
+                <div class="part10">
+                    <div class="lineaCentroContado"></div>
+                    <div class="textoCentro">PRECIO DE CONTADO</div>
+                    <div class="lineaCentroContado"></div>
+                </div>
+
+                <div class="part5">
+                    <div class="precio">549.000,00</div>
+                </div>
+                <div class="part11">
+                    <span>PRECIO SIN IMP. NAC.:</span>
+                    <div style="width: 3%;"></div>
+                    <div>
+                        <div class="precioSinImpuestos">453.719,01</div>
+                    </div>
+                </div>
+                <div class="part6">
+                    <div class="leyendaGarantia">FINANCIACIÓN</div>
+                </div>
+                 <div class="part6b">
+                    <div class="logoTarjeta">
+                        
+                    </div>
+                     <div class="sinContrato">
+                        <div class="leyendaCR">PRECIO SIN CONTRATO DE REPARACION</div>
+                        <div class="separador"></div>
+                    </div>
+                    <div class="conContrato">
+                        <div class="leyendaCR">PRECIO CON CONTRATO DE REPARACION DE 12 MESES</div>
+                        <div class="separador"></div>
+                    </div>
+                </div>
+                <div class="part7">
+                    <div class="logoTarjeta">
+                        <img src="../iconos/hipotecario.png">
+                        <div class="infoFinanciera">
+                            <div>TNA: 0%</div>
+                            <div>TEA: 0%</div>
+                            <div>CFT: 0%</div>
+                        </div>
+                    </div>
+
+
+                    <div class="sinContrato">
+                        <div class="contado">CONTADO:</div>
+                        <div class="precioContado">549.000,00</div>
+                        <div class="pft">549.000,00</div>
+                        <div class="cantidadCuotas">12 CUOTAS</div>
+                        <div class="precioCuota">45.750,00</div>
+                    </div>
+                    <div class="conContrato">
+                        <div class="contado">CONTADO:</div>
+                        <div class="precioContado">549.000,00</div>
+                        <div class="pft">549.000,00</div>
+                        <div class="cantidadCuotas">12 CUOTAS</div>
+                        <div class="precioCuota">45.750,00</div>
+                    </div>
+                </div>
+                <div class="part8">
+                    <div class="logoTarjeta">
+                        <img src="../iconos/naranjax.png">
+                        <div class="infoFinanciera">
+                            <div>TNA: 0%</div>
+                            <div>TEA: 0%</div>
+                            <div>CFT: 0%</div>
+                        </div>
+                    </div>
+
+                    <div class="sinContrato">
+                        <div class="contado">CONTADO:</div>
+                        <div class="precioContado">549.000,00</div>
+                        <div class="pft">549.000,00</div>
+                        <div class="cantidadCuotas">12 CUOTAS</div>
+                        <div class="precioCuota">45.750,00</div>
+                    </div>
+                    <div class="conContrato">
+                        <div class="contado">CONTADO:</div>
+                        <div class="precioContado">549.000,00</div>
+                        <div class="pft">549.000,00</div>
+                        <div class="cantidadCuotas">12 CUOTAS</div>
+                        <div class="precioCuota">45.750,00</div>
+                    </div>
+                </div>
+                <div class="part9">
+                    <div class="logoTarjeta">
+                        <img src="../iconos/visa.png">
+                        <div class="infoFinanciera">
+                            <div>TNA: 0%</div>
+                            <div>TEA: 0%</div>
+                            <div>CFT: 0%</div>
+                        </div>
+                    </div>
+
+                    <div class="sinContrato">
+                        <div class="contado">CONTADO:</div>
+                        <div class="precioContado">549.000,00</div>
+                        <div class="pft">549.000,00</div>
+                        <div class="cantidadCuotas">12 CUOTAS</div>
+                        <div class="precioCuota">45.750,00</div>
+                    </div>
+                    <div class="conContrato">
+                        <div class="contado">CONTADO:</div>
+                        <div class="precioContado">549.000,00</div>
+                        <div class="pft">549.000,00</div>
+                        <div class="cantidadCuotas">12 CUOTAS</div>
+                        <div class="precioCuota">45.750,00</div>
+                    </div>
+                </div>
+                <div class="logoLibertad">
+                    <img src="logoLibertad.png" width="55" height="25">
+                </div>
+	        </div>
+        </div>
+    </template>
+    
+</body>
+
+
+</html>

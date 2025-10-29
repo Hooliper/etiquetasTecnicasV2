@@ -1,0 +1,240 @@
+.container-fluid{
+	background-color: aliceblue;
+	padding-top: 20px;
+	display: flex;
+    flex-direction: row;
+	min-height: 100vh;
+}
+
+.lateral{
+	width: 16%;
+	font-family: sans-serif;
+}
+
+/* Estilo para el contenedor del formulario */
+.mb-3 {
+	border: solid;
+	border-color: #999;
+	border-radius: 25px;
+	padding: 20px;
+	background-color: #f9f9f9;
+  }
+  
+  /* Estilo para el label dentro del contenedor */
+  .mb-3 label {
+	margin-top: 6px;
+	margin-left: 6px;
+	margin-right: 6px;
+	margin-bottom: 12px;
+	font-weight: bold;
+  }
+  
+  /* Estilo para el input tipo file */
+  .mb-3 input[type="file"] {
+	margin-bottom: 6px;
+	margin-left: 6px;
+	margin-right: 10px;
+	width: 100%;
+	padding: 12px 18px;
+	border: 2px solid #ccc;
+	border-radius: 8px;
+	font-size: 16px;
+	background-color: #fff;
+	cursor: pointer;
+	transition: all 0.3s ease;
+  }
+  
+  .mb-3 input[type="file"]:hover {
+	border-color: #007bff;
+	background-color: #f1f1f1;
+  }
+  
+
+  /* Estilo para el botón customizado de carga */
+  .custom-file-upload {
+	display: inline-block;
+	padding: 12px 20px;
+	background-color: #007bff;
+	color: white;
+	font-size: 16px;
+	border-radius: 8px;
+	cursor: pointer;
+	text-align: center;
+	transition: background-color 0.3s ease;
+  }
+  
+  .custom-file-upload:hover {
+	background-color: #0056b3;
+  }
+  
+  .custom-file-upload i {
+	margin-right: 8px;
+  }
+  
+  /* Asegúrate de ocultar el input real */
+  #formFile {
+	display: none;
+  }
+  
+
+.cargaManual{
+	border: solid;
+	border-color: #999;
+	border-radius: 25px;
+	padding: 9px;
+}
+
+.cargaManual label.form-label{
+	margin-top: 6px;
+	margin-left: 6px;
+	margin-right: 6px;
+	margin-bottom: 8px;
+}
+
+.cargaManual .labels{
+	margin-left: 6px;
+	font-size: 12px;
+}
+
+.cargaManual input,
+.cargaManual div, 
+.cargaManual select{
+	margin-left: 6px;
+	margin-right: 6px;
+	margin-bottom: 0px;
+	width: 96%;
+}
+
+.btn{
+	margin-top: 20px;
+}
+
+.divisor{
+	background-color: #999;
+	width: 2px;
+	margin-left: 8px;
+	margin-right: 8px;
+}
+
+#divTabla{
+	display: none;
+	font-size: 14px;
+	width: 80%;
+}
+
+#divTabla input, 
+#divTabla select{
+	font-size: 14px;
+	padding: 2px;
+	text-align: center;
+}
+
+.cargaManual input.inputCod {
+	text-align: left;
+}
+
+.cargaManual input.inputCod::-webkit-inner-spin-button {
+	-webkit-appearance: none;
+	margin: 0;
+  }
+
+.inputPrecio {
+	text-align: left;
+}
+
+.columnaCod {
+	width: 5%;
+}
+
+.columnaDesc {
+	width: 30%;
+}
+
+.columnaPrecio {
+	width: 10%;
+}
+
+.columnaPlan {
+	width: 20%;
+}
+
+.columnaCant {
+	width: 5%;
+}
+
+.celdaAlineadaDerecha {
+	text-align: right;
+	vertical-align: middle;
+}
+
+.celdaDesc {
+	text-align: left;
+	vertical-align: middle;
+}
+
+td {
+	border: 1px solid;
+}
+
+.codError{
+	color: aliceblue;
+	font-size: 12px;
+	background-color: red;
+	border-radius: 10px;
+	padding: 1px;
+	padding-left: 5px;
+	padding-right: 5px;
+	position: fixed;
+	margin-top: 20px;
+	margin-left: 40px;
+	
+}
+
+.borrar{
+	color: red;
+	text-decoration:none;
+}
+
+.botonEdit{
+  border: none;
+  color: black;
+  padding: 3px 3px;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.image-selector {
+	display: flex;
+	gap: 10px;
+	flex-wrap: wrap;
+	justify-content: center;
+	background-color: black;
+  }
+  
+  .selectable-image {
+	width: 40px;
+	height: 40px;
+	cursor: pointer;
+  }
+  
+  .selectable-image:hover {
+	opacity: 0.7;
+  }
+
+  .detalleImg {
+	cursor: pointer;
+  }
+
+  #modalPlan {
+    width: 95%;
+    height: 32px; 
+    padding: 5px 10px;
+	margin-left: auto;
+    margin-right: auto;
+}
+
+#modalEAN {
+	margin-right: 8px;
+}
+
+
